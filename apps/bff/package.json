@@ -1,0 +1,12 @@
+{
+  "name": "@ops/bff",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "@ops/shared": "workspace:*"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11"
+  }
+}
